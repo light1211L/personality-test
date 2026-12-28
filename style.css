@@ -159,3 +159,53 @@ footer {
     }
 }
 ```
+.progress {
+    background: #30203f;
+    height: 8px;
+    border-radius: 20px;
+    margin: 25px auto;
+    max-width: 500px;
+}
+
+.progress-fill {
+    background: #a855f7;
+    height: 100%;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.question {
+    margin: 35px 0;
+    color: white;
+}
+
+.answers {
+    display: grid;
+    gap: 15px;
+    max-width: 550px;
+    margin: auto;
+}
+
+.answer-btn {
+    padding: 17px;
+    border: 1px solid #65358b;
+    background: #211431;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.answer-btn:hover {
+    background: #7026bd;
+}
+
+.result-title {
+    color: #c084fc;
+    font-size: 28px;
+    margin: 25px;
+}
+
+.result-description {
+    margin-bottom: 30px;
+}
